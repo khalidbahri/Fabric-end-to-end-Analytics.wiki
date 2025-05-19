@@ -7,7 +7,8 @@ Click here for the code used in the [pl_stg_processing_nyctaxi](https://github.c
 
 Click here for the code used in the [pl_processing_nyctaxi](https://github.com/khalidbahri/Fabric-end-to-end-Analytics/wiki/02.-Code-used-in-Pipeline:-pl_pres_processing_nyctaxi) Pipeline
 
-## Data Dictionary
+## Data Dictionary - Yellow Taxi Trip Records
+This data dictionary describes yellow taxi trip data 
 |Field Name | Description|
 |---|---|
 |VendorID|A code indicating the TPEP provider that provided the record. <br> 1 = Creative Mobile Technologies, LLC <br> 2 = Curb Mobility, LLC <br> 6 = Myle Technologies Inc <br> 7 = Helix |
